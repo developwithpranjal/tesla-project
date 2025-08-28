@@ -1,0 +1,436 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+}
+.header{
+    align-items: center;
+    justify-content: space-between;
+    display: flex;
+    width: 100%;
+    top: 0;
+    z-index: 2;
+    position: fixed;
+
+}
+.logo{
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    /* padding-top: 2px; */
+    padding-bottom: 80px;
+    /* color: red ; */
+}
+.models ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* list-style: none; */
+    list-style: none;
+gap: 20px;
+padding-bottom: 70px;
+/* text-decoration: none; */
+}
+.models ul li a{
+    color: black;
+    font-weight: bold;
+    list-style: none;
+    text-decoration: none;
+}
+.rightsection ul{
+    list-style: none;
+    /* text-align:;
+     */
+align-items: center;
+justify-content: right;
+display: flex;
+gap: 20px;
+padding-bottom: 70px;
+padding-right: 20px;
+
+}
+.rightsection ul li a{
+    color: black;
+    font-weight: bold;
+    text-decoration: none;
+}
+.model3image img{
+    width: 100%;
+    height: 100%;
+    /* object-fit: fill; */
+    object-fit: cover;
+}
+.model3image{
+    height: 100vh;
+    width: 100%;
+}
+.model_3 h2{
+    font-weight: bold;
+    font-size: 40px;
+    position: absolute;
+    top: 4rem;
+    /* right: 30rem;
+     */
+     left: 36rem;
+     padding-top: 40px;
+}
+.model_3{
+    /* margin: auto; */
+    position: relative;
+}
+.model_3 p{
+    font-weight: 500;
+    position: absolute;
+    left: 520px;
+    top: 9.5rem;
+}
+.model_3 .order_button{
+    background-color: rgb(71, 70, 70); 
+    color: white;
+    border-radius: 16.5px;
+     position: absolute;
+   
+     top: 30rem;
+     border: none;
+     width: 10rem;
+     padding: 5px 25px;
+     left: 28rem;
+}
+.model_3 .inventory_button{
+   
+    position: absolute;
+    top: 30rem;
+    left: 40rem;
+    border-radius: 16.5px;
+    border: none;
+    color: rgb(71, 70, 70);
+    background-color: rgb(233, 233, 234);
+    padding: 5px 25px;
+    
+    
+    /* width: 10rem; */
+ 
+
+}
+.modelyimage img{
+    width: 100%;
+    height: 100%;
+   
+    object-fit: cover;
+}
+.modelyimage{
+    height: 100vh;
+    width: 100%;
+}
+.model_y h2{
+    font-weight: bold;
+    font-size: 40px;
+    position: absolute;
+    top: 4rem;
+     
+     left: 36rem;
+     padding-top: 40px;
+}
+.model_y{
+    
+    position: relative;
+}
+.model_y p{
+    font-weight: 500;
+    position: absolute;
+    left: 522px;
+    top: 9.5rem;
+}
+.model_y .order_button2{
+    background-color: rgb(71, 70, 70); 
+    color: white;
+    border-radius: 16.5px;
+     position: absolute;
+   
+     top: 32rem;
+     border: none;
+     width: 10rem;
+     padding: 5px 25px;
+     left: 28rem;
+}
+.model_y .inventory_button2{
+    
+    position: absolute;
+    top: 32rem;
+    left: 40rem;
+    border-radius: 16.5px;
+    border: none;
+    color: rgb(71, 70, 70);
+    background-color: rgb(233, 233, 234);
+    padding: 5px 25px;
+    
+    
+    /* width: 10rem; */
+    
+}
+.modelsimage img{
+    width: 100%;
+    height: 100%;
+    /* object-fit: fill; */
+    object-fit: cover;
+}
+.modelsimage{
+    height: 100vh;
+    width: 100%;
+}
+.model_s h2{
+    font-weight: bold;
+    font-size: 40px;
+    position: absolute;
+    top: 3rem;
+    /* right: 30rem;
+     */
+     left: 36rem;
+     padding-top: 40px;
+}
+.model_s{
+    /* margin: auto; */
+    position: relative;
+}
+.model_s p{
+    font-weight: 500;
+    position: absolute;
+    left: 522px;
+    top: 8.5rem;
+}
+.model_s .order_button3{
+    background-color: rgb(71, 70, 70); 
+    color: white;
+    border-radius: 16.5px;
+     position: absolute;
+   
+     top: 30rem;
+     border: none;
+     width: 10rem;
+     padding: 5px 25px;
+     left: 28rem;
+}
+.model_s .inventory_button3{
+   
+    position: absolute;
+    top: 30rem;
+    left: 40rem;
+    border-radius: 16.5px;
+    border: none;
+    color: rgb(71, 70, 70);
+    background-color: rgb(233, 233, 234);
+    padding: 5px 25px;
+    
+    
+    /* width: 10rem; */
+ 
+
+}
+
+.modelximage img{
+    width: 100%;
+    height: 100%;
+   
+    object-fit: cover;
+}
+.modelximage{
+    height: 100vh;
+    width: 100%;
+}
+.model_x h2{
+    font-weight: bold;
+    font-size: 40px;
+    position: absolute;
+    top: 3rem;
+     
+     left: 36rem;
+     padding-top: 40px;
+}
+.model_x{
+    
+    position: relative;
+}
+.model_x p{
+    font-weight: 500;
+    position: absolute;
+    left: 525px;
+    top: 8.5rem;
+}
+.model_x .order_button4{
+    background-color: rgb(71, 70, 70); 
+    color: white;
+    border-radius: 16.5px;
+     position: absolute;
+   
+     top: 30rem;
+     border: none;
+     width: 10rem;
+     padding: 5px 25px;
+     left: 28rem;
+}
+.model_x .inventory_button4{
+    
+    position: absolute;
+    top: 30rem;
+    left: 40rem;
+    border-radius: 16.5px;
+    border: none;
+    color: rgb(71, 70, 70);
+    background-color: rgb(233, 233, 234);
+    padding: 5px 25px;
+    
+    
+    /* width: 10rem; */
+    
+}
+
+.panelimage img{
+    width: 100%;
+    height: 100%;
+   
+    object-fit: cover;
+}
+.panelimage{
+    height: 100vh;
+    width: 100%;
+}
+.solarpanels h2{
+    font-weight: bold;
+    font-size: 40px;
+    position: absolute;
+    top: 4rem;
+     
+     left: 30rem;
+     padding-top: 40px;
+}
+.solarpanels{
+    
+    position: relative;
+}
+.solarpanels p{
+    font-weight: 500;
+    position: absolute;
+    left: 520px;
+    top: 9.5rem;
+}
+.solarpanels .ordernowbutton1{
+    background-color: rgb(71, 70, 70); 
+    color: white;
+    border-radius: 16.5px;
+     position: absolute;
+   
+     top: 50rem;
+     border: none;
+     width: 10rem;
+     padding: 5px 25px;
+     left: 28rem;
+}
+.solarpanels .learnmorebutton1{
+    
+    position: absolute;
+    top: 50rem;
+    left: 40rem;
+    border-radius: 16.5px;
+    border: none;
+    color: rgb(71, 70, 70);
+    background-color: rgb(233, 233, 234);
+    padding: 5px 25px;
+    
+    
+    width: 10rem;
+    
+}
+.roofimage img{
+    width: 100%;
+    height: 100%;
+   
+    object-fit: cover;
+}
+.roofimage{
+    height: 100vh;
+    width: 100%;
+}
+.solarroof h2{
+    font-weight: bold;
+    font-size: 40px;
+    position: absolute;
+    top: 5rem;
+     
+     left: 32rem;
+     padding-top: 40px;
+}
+.solarroof{
+    
+    position: relative;
+}
+.solarroof p{
+    font-weight: 500;
+    position: absolute;
+    left: 480px;
+    top: 11rem;
+}
+.solarroof .ordernowbutton2{
+    background-color: rgb(71, 70, 70); 
+    color: white;
+    border-radius: 16.5px;
+     position: absolute;
+   
+     top: 33rem;
+     border: none;
+     width: 10rem;
+     padding: 5px 25px;
+     left: 28rem;
+}
+.solarroof .learnmorebutton2{
+    
+    position: absolute;
+    top: 33rem;
+    left: 40rem;
+    border-radius: 16.5px;
+    border: none;
+    color: rgb(71, 70, 70);
+    background-color: rgb(233, 233, 234);
+    padding: 5px 25px;
+    
+    
+    width: 10rem;
+    
+}
+
+.accessories img{
+    width: 100%;
+    height: 100%;
+   
+    object-fit: cover;
+}
+.accessoriesimage {
+    height: 100vh;
+    width: 100%;
+}
+.accessories h2{
+    font-weight: bold;
+    font-size: 40px;
+    position: absolute;
+    top: 3.5rem;
+     
+     left: 34rem;
+     padding-top: 40px;
+}
+.accessories {
+    
+    position: relative;
+}
+
+.accessories .ordernowbutton3{
+    background-color: rgb(71, 70, 70); 
+    color: white;
+    border-radius: 16.5px;
+     position: absolute;
+   
+     top: 33rem;
+     border: none;
+     width: 10rem;
+     padding: 5px 25px;
+     left: 35rem;
+}
